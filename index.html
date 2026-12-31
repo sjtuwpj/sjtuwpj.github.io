@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aspect Ratio Calculator &amp; Crop Preview | Frame Ratio</title>
+<meta name="description" content="Calculate a missing width or height, simplify pixel dimensions, and see a centered crop on your photo. Includes a size chart for eight common aspect ratios.">
+<link rel="canonical" href="https://sjtuwpj.github.io/">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="./"><img src="mark.svg" alt="" width="32" height="32">Frame Ratio</a>
+<nav aria-label="Page"><a href="#sizes">Size chart</a><a href="#guide">How it works</a></nav></div></header>
+<main class="wrap">
+<h1>Aspect ratio calculator<span>.</span></h1>
+<p class="intro">Pick a ratio, set a dimension and see what fits inside the frame.</p>
+<noscript>Enable JavaScript to adjust the preview, or use the <a href="#sizes">size chart</a> and <a href="#guide">formulas</a> below.</noscript>
+<div class="tool">
+<section class="preview" aria-label="Crop preview">
+<div class="photo" id="photo"><img src="coast.svg" id="art" alt="A sailboat off a forested coast at sunset" width="1440" height="960">
+<div class="frame" id="frame"><i></i><i></i><i></i><i></i><div id="grid"></div></div></div>
+<div class="under"><button type="button" id="choose"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 18 6-6 4 4 3-3 5 5"/><circle cx="15" cy="8" r="1.5"/></svg>Use a photo</button>
+<input type="file" hidden id="upload" accept="image/png,image/jpeg,image/webp">
+<button id="remove" hidden>Remove</button>
+<label class="toggle"><input type="checkbox" id="showGrid" checked>Grid</label></div>
+<p class="hint" id="note" role="status">Photos stay in your browser. Preview only.</p>
+</section>
+<section class="controls" aria-label="Calculator">
+<div class="row"><h2>Aspect ratio</h2><button id="reset"><svg viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 6M4 5v6h6"/></svg>Reset</button></div>
+<div class="presets" aria-label="Ratio presets">
+<button data-ratio="16:9" aria-pressed="true"><b style="width:20px;height:11.25px"></b>16:9</button>
+<button data-ratio="3:2" aria-pressed="false"><b style="width:20px;height:13.333333333333334px"></b>3:2</button>
+<button data-ratio="4:3" aria-pressed="false"><b style="width:20px;height:15px"></b>4:3</button>
+<button data-ratio="1:1" aria-pressed="false"><b style="width:20px;height:20px"></b>1:1</button>
+<button data-ratio="5:4" aria-pressed="false"><b style="width:20px;height:16px"></b>5:4</button>
+<button data-ratio="4:5" aria-pressed="false"><b style="width:16px;height:20px"></b>4:5</button>
+<button data-ratio="2:3" aria-pressed="false"><b style="width:13.333333333333334px;height:20px"></b>2:3</button>
+<button data-ratio="9:16" aria-pressed="false"><b style="width:11.25px;height:20px"></b>9:16</button>
+</div>
+<div class="fields">
+<label>Width<span><input id="width" type="number" min="1" max="999999" inputmode="numeric" value="1920">px</span></label>
+<button id="swap" aria-label="Swap width and height" title="Swap width and height"><svg viewBox="0 0 24 24"><path d="M3 8h17l-4-4M21 16H4l4 4"/></svg></button>
+<label>Height<span><input id="height" type="number" min="1" max="999999" inputmode="numeric" value="1080">px</span></label>
+</div>
+<label class="lock"><input type="checkbox" id="lock" checked>Lock aspect ratio</label>
+<div class="result"><div><small>Ratio</small><output id="ratio">16:9</output></div>
+<button id="copy"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h1"/></svg><span>Copy size</span></button></div>
+<p class="hint" id="status" aria-live="polite">1920 × 1080 px · Landscape</p>
+</section></div>
+<section id="sizes" class="reference">
+<h2>Common frame sizes</h2>
+<p>Each pair is width × height in pixels. Double both numbers to keep the same shape.</p>
+<table><thead><tr><th>Ratio</th><th>Example</th><th>Double size</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><th>16:9</th><td>1280 × 720</td><td>2560 × 1440</td><td>Widescreen video</td></tr>
+<tr><th>3:2</th><td>1500 × 1000</td><td>3000 × 2000</td><td>Landscape photos</td></tr>
+<tr><th>4:3</th><td>1024 × 768</td><td>2048 × 1536</td><td>Presentation slides</td></tr>
+<tr><th>1:1</th><td>600 × 600</td><td>1200 × 1200</td><td>Square thumbnails</td></tr>
+<tr><th>5:4</th><td>1000 × 800</td><td>2000 × 1600</td><td>Horizontal prints</td></tr>
+<tr><th>4:5</th><td>800 × 1000</td><td>1600 × 2000</td><td>Portrait prints</td></tr>
+<tr><th>2:3</th><td>1000 × 1500</td><td>2000 × 3000</td><td>Vertical posters</td></tr>
+<tr><th>9:16</th><td>720 × 1280</td><td>1440 × 2560</td><td>Vertical video</td></tr>
+</tbody></table></section>
+<section id="guide" class="reference"><h2>How it works</h2>
+<div class="tips">
+<article><h3>Find the ratio</h3><p>Unlock the ratio and enter both dimensions. Divide each by their largest common factor. For a 2400 × 1600 photo, dividing both by 800 gives 3:2.</p></article>
+<article><h3>Resize proportionally</h3><p>For a ratio of A:B, multiply the new width by B and divide by A. A 16:9 frame at 1280 pixels wide needs 1280 × 9 ÷ 16 = 720 pixels of height. The calculator rounds to whole pixels.</p></article>
+<article><h3>Check a crop</h3><p>The white frame shows what a centered crop keeps. To fit a 2400 × 1600 photo into a square, keep the full height and trim 400 pixels from each side. Check the shaded edges for details you want to keep.</p></article>
+</div></section>
+</main>
+<footer class="wrap"><a class="brand" href="./"><img src="mark.svg" width="24" height="24" alt="">Frame Ratio</a><a href="#">Back to top ↑</a></footer>
+</body></html>

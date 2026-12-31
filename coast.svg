@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" width="1440" height="960">
+<title>Late sun over a sailing boat in a sheltered bay</title>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#6dabb4"/><stop offset=".35" stop-color="#ffd8a2"/><stop offset=".64" stop-color="#ffbb79"/></linearGradient>
+ <linearGradient id="sea" x2=".22" y2="1"><stop stop-color="#59a8a7"/><stop offset="1" stop-color="#0c5365"/></linearGradient>
+ <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.39" numOctaves="3" stitchTiles="stitch"/></filter>
+ <path id="bird" d="M0 0Q26 -7 37 6Q47 -11 80 -12Q51 -5 38 15Q27 3 0 0" fill="#142f36"/>
+ <path id="pine" d="M0 0l-5 32 2 -1 -9 19 5 -3 -11 22 6 -2 -13 23 20 -7 -1 22h10l-1 -21 22 8 -14 -24 6 3 -10 -24 5 3 -9 -20 2 1z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0h1440v960H0z"/>
+<circle cx="885" cy="354" r="149" fill="#f64c22"/>
+<path fill="#fff3d0" opacity=".68" d="M0 278l230 9 83 13 263 9 -144 8L0 315zM1440 198l-260 19 -79 13 -140 7 479 -5zM619 377l245 5 94 7H709zM0 215l213 7H0z"/>
+<use href="#bird" transform="translate(485 270) rotate(-10) scale(.87)"/><use href="#bird" transform="translate(605 228) rotate(13) scale(.49)"/><use href="#bird" transform="translate(617 305) rotate(7) scale(.36)"/>
+<path fill="#bb8881" d="M0 396L100 342 183 376 301 354 368 379 455 406 519 438 567 443 657 483 716 489 812 536H0zm1440 -69l-70 -9 -191 56 -69 49 -71 19 -40 41 -106 41 -58 14h605z"/>
+<path fill="#5e7881" d="M0 330l141 46 81 45 181 22 108 51 123 35 11 9H0zm1440 20l-158 31 -105 81 -64 9 -59 35 -99 22 -16 10h501z"/>
+<path fill="url(#sea)" d="M0 535h1440v425H0z"/>
+<path fill="#ffdfa3" d="M210 535h1040l-258 7 -92 6 138 4 -190 4 87 7 -175 -3 74 -8 -110 -6zM765 576l240 -4 -86 7zM814 596l98 -6 72 4zM673 608l190 -3 -36 6zM910 616l95 -3 44 3zM737 633l229 -4 -73 8zM877 655l123 -4 -30 6zM710 681l147 -5 61 4zM931 705l109 -3 -61 7zM830 740l140 -6 -50 9z"/>
+<path fill="#23505c" d="M0 307l113 52 66 48 91 18 45 40 86 17 29 32 112 42 1 10H0zm1440 83l-67 22 -61 44 -53 11 -50 47 -79 22 -50 19h360z"/>
+<path fill="#0e3742" d="M0 397l121 49 68 58 82 20 83 18 73 56 -152 8 -275 9zm1440 61l-104 59 -78 11 -79 56h261z"/>
+<g fill="#0e3742"><use href="#pine" transform="translate(114 319) scale(1.7)"/><use href="#pine" transform="translate(167 393) scale(1.32)"/><use href="#pine" transform="translate(208 445) scale(.84)"/><use href="#pine" transform="translate(264 458) scale(.85)"/><use href="#pine" transform="translate(313 490) scale(.72)"/><use href="#pine" transform="translate(1300 459) scale(.88)"/><use href="#pine" transform="translate(1332 450) scale(.85)"/><use href="#pine" transform="translate(1380 350) scale(1.5)"/></g>
+<path fill="#a3d1bc" d="M497 571l189 -3 -69 6zM354 649l204 -7 -71 8zM12 687l541 -4 -300 10zM475 716l248 -4 -164 10zM1180 613l260 -5v8zM1000 648l440 -4 -260 9zM1040 732l270 -8 -47 9zM768 781l390 -10 -209 13zM510 804l256 -7 -171 9z"/>
+<path fill="#102f38" d="M704 482h4v202h-4zM612 670l180 -4 -26 25 -128 -1z"/>
+<path fill="#fff6d5" d="M698 487Q630 568 623 658l75 3zM715 525l65 130 -65 4z"/>
+<path fill="#fe522b" d="M703 479v22l-51 -8zM635 686h137l-5 7H643z"/>
+<path fill="#092e3c" opacity=".63" d="M610 701l181 -4 -40 9 -56 -1 -69 7zM660 723l106 -5 -15 6zM401 785l238 -3 -70 8zM879 813l220 -4 -86 7z"/>
+<path fill="#0c3b46" d="M0 622l73 5 99 55 153 47 92 61 89 27 84 57 97 38 66 48H0zm1440 61l-95 31 -96 91 -138 41 -86 58 -150 56h565z"/>
+<g fill="#092732"><use href="#pine" transform="translate(15 218) scale(5.6)"/><use href="#pine" transform="translate(172 508) scale(3.25)"/><use href="#pine" transform="translate(270 573) scale(2.8)"/><use href="#pine" transform="translate(336 694) scale(1.96)"/><use href="#pine" transform="translate(1410 396) scale(5)"/><use href="#pine" transform="translate(1304 570) scale(3.53)"/><use href="#pine" transform="translate(1190 718) scale(2.4)"/>
+<path d="M0 647l391 182 142 21 172 110H0zm1440 51l-290 175 -70 6 -160 81h520z"/></g>
+<path filter="url(#noise)" opacity=".17" style="mix-blend-mode:multiply" d="M0 0h1440v960H0z"/>
+</svg>

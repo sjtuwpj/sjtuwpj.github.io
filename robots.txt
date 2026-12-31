@@ -1,0 +1,7 @@
+User-agent: CCBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://sjtuwpj.github.io/sitemap.xml
